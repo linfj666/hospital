@@ -1,0 +1,37 @@
+PASS | T00 数据库打开成功
+PASS | T01 四个页面与堆栈控件都找到了
+PASS | T01 登录控件就绪
+PASS | T01 表格与搜索框就绪
+PASS | T02 启动时显示登录页
+PASS | T03 密码错误时不进入主界面
+PASS | T03 密码错误有提示框
+PASS | T04 正确凭据进入欢迎页
+PASS | T05 点击“患者管理”切到患者页
+PASS | T06 TableView 绑定了 QSqlTableModel
+PASS | T06 表格显示 15 条初始数据
+PASS | T06 表头已本地化为中文
+PASS | T07 按姓名查询“李”命中 1 条
+PASS | T08 查询无结果时表格为空
+PASS | T08 清空条件后恢复全量
+PASS | T09 非 SELECT 语句被拦截，数据未变
+PASS | T09 拦截时给出提示
+PASS | T09 合法 SELECT 能出结果
+PASS | T10 直接插入一条测试数据
+PASS | T10 刷新后表格变成 16 条
+PASS | T10 删除测试数据
+PASS | T10 删除并刷新后回到 15 条
+PASS | T11 欢迎页有 4 个入口按钮
+PASS | T11 三个选做页面都已创建
+PASS | T12 点“科室管理”切到科室页
+PASS | T12 科室至少 5 条
+PASS | T12 科室搜索“内”命中 1 条
+PASS | T13 点“医生管理”切到医生页
+PASS | T13 医生至少 6 条
+PASS | T13 医生搜索“王”命中 1 条（JOIN 后不报 ambiguous）
+PASS | T13 清空条件后恢复 6 条
+PASS | T14 点“操作记录”切到记录页
+PASS | T14 操作记录至少 1 条
+PASS | T14 登录动作确实写入了 History 表
+PASS | T14 多次操作后记录页能看到 5 条以上
+PASS | T15 患者信息对话框可以正常打开
+---- 结果：通过 36 项，失败 0 项 ----
